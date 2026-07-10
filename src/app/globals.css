@@ -1,0 +1,44 @@
+@import "tailwindcss";
+
+/* -----------------------------
+   ARIA MJ Design System
+------------------------------*/
+
+:root{
+  --background:#0B0B0B;
+  --foreground:#ffffff;
+
+  --primary:#F58220;
+  --secondary:#1B1B1B;
+
+  --muted:#8C8C8C;
+}
+
+*{
+  margin:0;
+  padding:0;
+  box-sizing:border-box;
+}
+
+html{
+  scroll-behavior:smooth;
+}
+
+body{
+  font-family:"Yekan Bakh",sans-serif;
+  overflow-x:hidden;
+}
+
+/* فقط سایت اصلی */
+
+.site-theme{
+  background:#0B0B0B;
+  color:#ffffff;
+}
+
+/* فقط پنل مدیریت */
+
+.admin-theme{
+  background:#f4f4f5;
+  color:#18181b;
+}

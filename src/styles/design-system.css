@@ -1,0 +1,12 @@
+:root {
+  --color-primary: #F58220;
+  --color-bg: #0A0A0A;
+  --color-card: rgba(255,255,255,.04);
+  --color-border: rgba(255,255,255,.10);
+
+  --radius-card: 24px;
+
+  --shadow-primary: 0 0 35px rgba(245,130,32,.18);
+
+  --space-section: 96px;
+}

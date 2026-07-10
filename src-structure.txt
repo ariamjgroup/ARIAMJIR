@@ -1,0 +1,97 @@
+﻿Folder PATH listing for volume My Passport
+Volume serial number is 000001AC 2446:C78F
+D:\ARIAMJIR\ARIAMJ-IR\SRC
++---app
+ª       favicon.ico
+ª       globals.css
+ª       layout.tsx
+ª       page.tsx
+ª       
++---components
+ª   +---cards
+ª   +---common
+ª   +---hero
+ª   ª       Hero.tsx
+ª   ª       HeroContent.tsx
+ª   ª       HeroSlider.tsx
+ª   ª       HeroStats.tsx
+ª   ª       SearchOverlay.tsx
+ª   ª       
+ª   +---home
+ª   ª       Ads.tsx
+ª   ª       Brands.tsx
+ª   ª       Categories.tsx
+ª   ª       FeaturedBusinesses.tsx
+ª   ª       Knowledge.tsx
+ª   ª       LatestAds.tsx
+ª   ª       Marketplace.tsx
+ª   ª       News.tsx
+ª   ª       QuickActions.tsx
+ª   ª       Services.tsx
+ª   ª       SocialLinks.tsx
+ª   ª       WhyUs.tsx
+ª   ª       
+ª   +---layout
+ª   ª   ª   Footer.tsx
+ª   ª   ª   TopBar.tsx
+ª   ª   ª   
+ª   ª   +---header
+ª   ª   ª       CTAButton.tsx
+ª   ª   ª       DesktopHeader.tsx
+ª   ª   ª       Header.tsx
+ª   ª   ª       HeaderSearch.tsx
+ª   ª   ª       index.tsx
+ª   ª   ª       Logo.tsx
+ª   ª   ª       MegaMenu.tsx
+ª   ª   ª       MobileHeader.tsx
+ª   ª   ª       NavMenu.tsx
+ª   ª   ª       
+ª   ª   +---styles
+ª   +---search
+ª   +---sections
+ª   +---styles
+ª   +---ui
++---config
+ª       brand.ts
+ª       social.ts
+ª       
++---core
++---data
+ª       menu.ts
+ª       services.ts
+ª       site.ts
+ª       social.ts
+ª       
++---features
+ª   +---academy
+ª   +---ads
+ª   ª       Ads.tsx
+ª   ª       
+ª   +---brands
+ª   ª       Brands.tsx
+ª   ª       
+ª   +---companies
+ª   +---knowledge
+ª   ª       Knowledge.tsx
+ª   ª       
+ª   +---marketplace
+ª   ª       Marketplace.tsx
+ª   ª       
+ª   +---news
+ª   ª       News.tsx
+ª   ª       
+ª   +---repair
+ª   +---shop
+ª   +---technical-services
++---hooks
++---lib
+ª       utils.ts
+ª       
++---providers
++---seo
++---services
+ª       Services.tsx
+ª       
++---store
++---types
++---utils
